@@ -1,0 +1,12 @@
+rid	stage	note
+E:xie2025redteaming#2	model_input	Prompt-Guard screens tool descriptions
+E:secureagentbench2025#3	model_input	security reminders in the agent prompt
+N08775#2	action_review	flag-only monitor inspects each pending tool call
+S063#1	ingestion	skill packages screened before installation
+S062#1	predeployment	taint audit of application code paths to execution sinks
+F:guo2026redcodeagent#2	model_input	LlamaFirewall and LlamaGuard-3-8B guardrails evaluated against RedCodeAgent on R
+F:peng2026correct#2	model_input	FCV safety system prompt: prompt-level safeguard against FCV-Attack on SWE-bench
+F:ning2026skillharm#2	ingestion	Skill scanners, defensive system prompt and output guardrail evaluated against S
+F:liu2026mention#2	ingestion	Skill detection pipeline: static pattern plus sandboxed behavioral verification 
+N13929#3	authorization	read-only database role; query rewriting before execution
+N13288#1	authorization	rules checked before a code agent's action runs

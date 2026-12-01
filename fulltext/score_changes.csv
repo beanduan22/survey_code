@@ -1,0 +1,8 @@
+﻿fulltext_id,title,criterion,old (-1/0/1),new (-1/0/1),quality score,include,changed by
+F085,Generating Adversarial Examples for Holding Robustness of Source Code Processing Models,QAC5,0,1,10/12,yes,"first author, 2026-12-01"
+F463,Prompt-to-SQL Injections in LLM-Integrated Web Applications: Risks and Defenses,QAC7,0,1,10/12,yes,"first author, 2026-12-01"
+F114,ProSec: Fortifying Code LLMs with Proactive Security Alignment,venue confirmed; QAC5-10,E6 (no published version found),all 1 (12/12),12/12,yes,"first author, 2026-12-01"
+F392,Instruction Tuning for Secure Code Generation,venue confirmed; QAC5-10,E6 (no published version found),all 1 (12/12),12/12,yes,"first author, 2026-12-01"
+F596,AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents,"new record (safe-term extension, TS07)",,all 1 (12/12),12/12,yes,"first author, 2026-12-01"
+F075,BaxBench: Can LLMs Generate Correct and Secure Backends?,venue confirmed; QAC5-10,E6 (no published version found),0 0 1 1 0 0 (1 1 2 2 1 1 on 0-2),8/12,no,"first author, 2026-12-01"
+F185,EaTVul: ChatGPT-based Evasion Attack Against Software Vulnerability Detection,venue confirmed; QAC5-10,E6 (no published version found),0 0 1 1 0 0 (1 1 2 2 1 1 on 0-2),8/12,no,"first author, 2026-12-01"

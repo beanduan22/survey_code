@@ -1,0 +1,28 @@
+rid	origin	reason
+E:wan2022yousee#2	baseline	existing or generic defense run by the attack authors against their attack
+E:wu2024fdi#3	baseline	existing or generic defense run by the attack authors against their attack
+E:xie2025redteaming#2	baseline	existing or generic defense run by the attack authors against their attack
+E:yan2024codebreaker#2	baseline	existing or generic defense run by the attack authors against their attack
+E:sun2023badcode#2	baseline	existing or generic defense run by the attack authors against their attack
+E:yang2024afraidoor#2	baseline	existing or generic defense run by the attack authors against their attack
+E:aghakhani2024trojanpuzzle#2	baseline	existing or generic defense run by the attack authors against their attack
+E:li2023multitarget#2	baseline	existing or generic defense run by the attack authors against their attack
+E:transferable2026backdoor#2	baseline	existing or generic defense run by the attack authors against their attack
+E:wang2025draincode#2	baseline	existing or generic defense run by the attack authors against their attack
+E:shadowcode2024#2	baseline	existing or generic defense run by the attack authors against their attack
+E:backdoors2025summarizers#2	baseline	existing or generic defense run by the attack authors against their attack
+E:jenko2025insec#2	baseline	existing or generic defense run by the attack authors against their attack
+E:codecrash2025#2	baseline	existing or generic defense run by the attack authors against their attack
+F:tran2026poison#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:zhang2026grammar#3	baseline	existing or generic defense run by the authors of the attack or measurement
+F:nie2025secodeplt#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:zhao2026vibe#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:guo2026redcodeagent#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:peng2026correct#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:twist2026library#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:ning2026skillharm#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:storek2026xoxo#3	baseline	existing or generic defense run by the authors of the attack or measurement
+F:rawal2025benchmarking#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:ye2026semantically#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:yardim2026ai#2	baseline	existing or generic defense run by the authors of the attack or measurement
+F:serafini2025exploring#2	baseline	existing or generic defense run by the authors of the attack or measurement

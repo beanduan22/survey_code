@@ -1,0 +1,10 @@
+﻿fulltext_id,citation_key,contribution,role (from the authors),entry_point,system_form,preservation_support,outcome_evidence,adaptive,defense_origin,operator_class,category,basis
+F137,yardim2026ai,Yardim et al.: lab and online study of password storage with and without AI assistance,risk study,output/ecosystem,llm,--,L,--,--,--,IG,abstract in the search record
+F137,yardim2026ai,Explicit security instructions given to developers using AI assistance,defense,output/ecosystem,llm,--,L,no,baseline,--,dS,abstract in the search record
+F182,scaeg2026reentrancy,SCAEG: functionality-preserving perturbations against reentrancy vulnerability detectors,attack,inference input,task,A,R,no,--,structural,PE,abstract in the search record
+F182,scaeg2026reentrancy,VoteRD: ensemble reentrancy detector robust to SCAEG examples,defense,inference input,task,--,R,no,own,--,dR,abstract in the search record
+F280,serafini2025exploring,Serafini et al.: developers given insecure suggestions by a manipulated ChatGPT-like assistant,risk study,output/ecosystem,llm,--,L,--,--,--,IG,abstract in the search record
+F280,serafini2025exploring,"Security prompts, AI warnings, and password-storage guidelines as interventions",defense,output/ecosystem,llm,--,L,no,baseline,--,dS,abstract in the search record
+F359,choi2025attributing,Choi and Mohaisen: authorship attribution of ChatGPT-generated code,defense,output/ecosystem,llm,--,R,no,own,--,dW,abstract in the search record
+F439,tan2025coverage,CHT: coverage-based harmfulness testing of code LLMs through transformation prompts,attack,inference input,llm,--,L,no,--,prompt_nl,PR,abstract in the search record
+F439,tan2025coverage,CHT mitigation: harmfulness checks before code transformation,defense,inference input,llm,--,L,no,own,--,dR,abstract in the search record
