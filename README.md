@@ -1,8 +1,5 @@
 # Final corpus (181 works, 257 contributions)
 
-Data behind the current manuscript (`TOSEM_full/main.tex`). The rest of `code/` is the earlier pipeline
-(2026-11-19; 263 works, 348 contributions), from which the final corpus was derived; it is unchanged.
-
 ## Selection
 
 1. Search and deduplication are those of the earlier pipeline (`code/search/`): 30,810 records, 14,699 after
