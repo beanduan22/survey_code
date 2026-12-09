@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Recompute the tables and counts of the final corpus.
-# The final data files are laid over a copy of code/rebuild in a work directory
-# (default: code/final/work; override with WORK=/some/dir).
+# The final data files are laid over a copy of rebuild/ in a work directory
+# (default: final/work; override with WORK=/some/dir).
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
-ROOT="$(cd "$HERE/../.." && pwd)"
+ROOT="$(cd "$HERE/.." && pwd)"
 export WORK="${WORK:-$HERE/work}"
 mkdir -p "$WORK/code/search" "$WORK/latex/tables"
-cp -r "$ROOT/code/rebuild" "$ROOT/code/inputs" "$WORK/code/"
-cp "$ROOT/code/search/qac_merged.csv" "$WORK/code/search/"
+cp -r "$ROOT/rebuild" "$ROOT/inputs" "$WORK/code/"
+cp "$ROOT/search/qac_merged.csv" "$WORK/code/search/"
 for f in contributions_all.csv system_form.tsv defense_origin.tsv exec_defense_stage.tsv operator_class.tsv vuln_detection_targets.tsv field_overrides.tsv; do
   cp "$HERE/data/$f" "$WORK/code/rebuild/"
 done

@@ -1,5 +1,5 @@
 """Counts behind Sections 6 and 7 of the manuscript (macros nEffect, nEffectExec, nDefOnExec, nPresDep, nPresDepT).
-Run from anywhere: python3 code/final/scripts/insight_counts.py"""
+Run from anywhere: python3 final/scripts/insight_counts.py"""
 import csv
 from collections import Counter
 from pathlib import Path

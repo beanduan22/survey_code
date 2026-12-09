@@ -1,7 +1,7 @@
 """Final corpus under the venue rule: full-text table + re-scored works + additional works."""
 import csv, os, re, collections, sys
 from pathlib import Path
-FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parents[1]; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
+FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parent; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
 csv.field_size_limit(10**9)
 ld = lambda p, d=',': list(csv.DictReader(open(p, encoding='utf-8-sig', newline=''), delimiter=d))
 R = ld(FINAL / 'fulltext' / 'fulltext_assessment.csv')
@@ -11,7 +11,7 @@ F = {r['fulltext_id']: r for r in R}
 RS = ld(FINAL / 'fulltext' / 'rescored.csv')
 AD = ld(FINAL / 'fulltext' / 'additional_works.csv')
 NEW = ld(FINAL / 'fulltext' / 'newly_coded_works.csv')
-C = str(ROOT / 'code' / 'rebuild')
+C = str(ROOT / 'rebuild')
 old = ld(f'{C}/contributions_all.csv'); ov = {r['rid']: r['form'] for r in ld(f'{C}/system_form.tsv', '\t')}
 def form(r):
     if r['rid'] in ov: d = ov[r['rid']]

@@ -5,13 +5,13 @@ rank A* in ICORE2026; main track) or when the record does not show where the wor
 (preprints, records without a venue, repository labels). Records at any other venue, in gray
 repositories, and in side tracks are removed.
 
-Usage: python3 venue_filter.py REPO code/final/screening/term_filter_key.csv OUT_DIR [--seed 20261128] [--sample 0.10]
+Usage: python3 venue_filter.py REPO final/screening/term_filter_key.csv OUT_DIR [--seed 20261128] [--sample 0.10]
 """
 import csv, gzip, collections, re, sys, random, json
 csv.field_size_limit(10**9)
 REPO, KEY, OUT = sys.argv[1:4]
 opt = dict(zip(sys.argv[4::2], sys.argv[5::2])); SEED = int(opt.get('--seed', 20261128)); SHARE = float(opt.get('--sample', 0.10))
-R = {r['cand_id']: r for r in csv.DictReader(gzip.open(f'{REPO}/code/search/screen_auto.csv.gz', 'rt', encoding='utf-8'))}
+R = {r['cand_id']: r for r in csv.DictReader(gzip.open(f'{REPO}/search/screen_auto.csv.gz', 'rt', encoding='utf-8'))}
 K = list(csv.DictReader(open(KEY, encoding='utf-8-sig')))
 S = [dict(R[k['cand_id']], **k) for k in K]
 
@@ -72,11 +72,11 @@ def base(v):
 C_SIDE = re.compile(r"Findings|\bWS\b|Workshop|-[FCW]\b|NIER|Companion|Poster|Tool|Demo|@|PW\b|SEET|SEIP")
 C_LIST = {"ICSE","FSE","ESEC/FSE","ASE","ISSTA","OOPSLA","PLDI","POPL","SOSP","OSDI","FM","CCS","S&P","USENIX Sec","USENIX Sec.","NDSS","AAAI","NeurIPS","ACL","ICML","ICLR","CVPR","ICCV","SIGMOD","KDD","SIGKDD","ICDE","SIGIR","VLDB","CHI","CSCW","UIST","WWW","PACMSE","EMNLP","IJCAI","ICDM","WSDM","AAMAS",
           "TOSEM","TSE","TOPLAS","TSC","TDSC","TDSC EA","TIFS","TPAMI","JMLR","TKDE","TOIS","TODS","TOCHI","JACM","Proc. IEEE","Bioinformatics"}
-rows = list(csv.DictReader(open(f'{REPO}/code/rebuild/contributions_all.csv', encoding='utf-8-sig'))); work = {}
+rows = list(csv.DictReader(open(f'{REPO}/rebuild/contributions_all.csv', encoding='utf-8-sig'))); work = {}
 for r in rows: work.setdefault(r['citation_key'], r)
 corpus = {k for k, r in work.items() if not C_SIDE.search(r['venue']) and base(r['venue']) in C_LIST}
 norm = lambda t: re.sub(r'[^a-z0-9]', '', re.sub(r'\\[a-zA-Z]+|[{}]', '', t).lower())
-bib = open(opt.get('--bib', f'{REPO}/code/search/bib/earlier_references.bib'), encoding='utf-8').read(); tk = {}
+bib = open(opt.get('--bib', f'{REPO}/search/bib/earlier_references.bib'), encoding='utf-8').read(); tk = {}
 for m in re.finditer(r'@\w+\{([^,]+),(.*?)\n\}', bib, re.S):
     t = re.search(r'\btitle\s*=\s*\{(.*)\},?\s*\n', m.group(2))
     if t and m.group(1).strip() in corpus: tk[norm(t.group(1))] = m.group(1).strip()

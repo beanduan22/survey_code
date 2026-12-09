@@ -1,7 +1,7 @@
 """Sensitivity table and derived macros for the final corpus (four groups), reusing the repository's measures."""
 import csv, os, re, sys, collections
 from pathlib import Path
-FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parents[1]; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
+FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parent; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
 sys.path.insert(0, str(WORK / 'code' / 'rebuild'))
 import sensitivity as S
 csv.field_size_limit(10**9)

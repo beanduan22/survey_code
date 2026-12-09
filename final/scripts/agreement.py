@@ -1,8 +1,8 @@
 import csv, os, re, sys, collections
 from pathlib import Path
-FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parents[1]; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
+FINAL = Path(__file__).resolve().parents[1]; ROOT = FINAL.parent; WORK = Path(os.environ.get('WORK', FINAL / 'work'))
 csv.field_size_limit(10**9)
-C = str(ROOT / 'code'); NOW = str(FINAL / 'data' / 'contributions_all.csv')
+C = str(ROOT); NOW = str(FINAL / 'data' / 'contributions_all.csv')
 CHK = {'f728a7d1': 'coding_sample.csv', '681478d1': 'critical_codes_recheck.csv', '3d3d6bad': 'system_form_check.tsv', '4b673cd9': 'defense_origin_check.tsv'}
 ld = lambda p, d=',': list(csv.DictReader(open(p, encoding='utf-8-sig', newline=''), delimiter=d)); up = lambda p: FINAL / 'checks' / CHK[p]
 cur = {r['rid'] for r in ld(NOW)}; curk = {r['citation_key'] for r in ld(NOW)}

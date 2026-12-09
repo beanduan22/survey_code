@@ -1,9 +1,9 @@
 """Phase 2 term filters with the extended title terms, and their effect on Phase 3.
 
-Usage: python3 -I code/final/scripts/term_filters.py REPO OUT_DIR
+Usage: python3 -I final/scripts/term_filters.py REPO OUT_DIR
 
 Phase 2 keeps a record whose title contains a security or attack term (TITLE_TERMS of
-code/search/scripts/screen_auto.py plus EXTRA_TERMS) or whose abstract names an attack, and whose
+search/scripts/screen_auto.py plus EXTRA_TERMS) or whose abstract names an attack, and whose
 title names a code system or whose abstract contains at least three code-system terms (CODE_TERMS).
 Phase 3 applies the venue classes of scripts/venue_filter.py. The script checks that the original
 term list reproduces screening/term_filter_key.csv, then writes the records that pass with the
@@ -12,7 +12,7 @@ extended list (term_filter_key_extended.csv) and those whose outcome changes (ph
 import csv, gzip, re, sys, json, collections
 csv.field_size_limit(10**9)
 REPO, OUT = sys.argv[1:3]
-S = f"{REPO}/code/search"; FIN = f"{REPO}/code/final"
+S = f"{REPO}/search"; FIN = f"{REPO}/final"
 sys.path.insert(0, f"{S}/scripts")
 from screen_auto import TITLE_TERMS, ABSTRACT_RE
 EXTRA_TERMS = [r"intellectual property", r"infring", r"consent", r"inclusion", r"\bsafe\b"]
