@@ -1,13 +1,17 @@
-"""Oracle counts of the evidence-chain table (Section 6.1): contributions per group of Tables 4 and 5 by outcome oracle.
-Writes evidence_chain.csv and evidence_chain_cells.tex (N and shaded cells, in table order) to $WORK/latex/tables."""
+"""Recompute oracle counts from the final contribution sheet.
+
+Writes evidence_chain.csv and evidence_chain_cells.tex to $WORK, or to
+final/tables when WORK is unset.
+"""
 import csv, math, os
 from collections import Counter
 from pathlib import Path
 
 FINAL = Path(__file__).resolve().parents[1]
-WORK = Path(os.environ.get('WORK', FINAL / 'work'))
-OUT = WORK / 'latex' / 'tables'
-rows = list(csv.DictReader(open(WORK / 'code' / 'rebuild' / 'contributions_all.csv', encoding='utf-8-sig')))
+OUT = Path(os.environ.get('WORK', FINAL / 'tables'))
+OUT.mkdir(parents=True, exist_ok=True)
+with (FINAL / 'data' / 'contributions_all.csv').open(encoding='utf-8-sig', newline='') as fh:
+    rows = list(csv.DictReader(fh))
 CODES = 'RLCSXEF'
 FAMILY = {'insecure generation': 'R1 insecure generation', 'insecure-gen': 'R1 insecure generation', 'generation risk': 'R1 insecure generation',
           'membership': 'R2 privacy', 'leakage': 'R2 privacy', 'memorization': 'R2 privacy', 'privacy risk': 'R2 privacy',
