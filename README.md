@@ -21,6 +21,10 @@ Data and code for the systematic literature review. The final corpus contains 18
 
 The merged search records are saved; source-specific raw API exports and the full snowballing link graph are not included. The screening sheets and full-text decisions record the final selection. `final/tables/` contains the saved output of the analyses that used records outside the final corpus.
 
+The sheets in `final/fulltext/` record QAC5-QAC10 as -1, 0, or 1; the manuscript counts them as 0, 1, or 2 points and includes a work with at least 10 of the 12 points. This rule replaces the provisional threshold in `search/qac_definition.md`.
+
+Agreement on the 32 sampled contributions (`final/checks/coding_sample.csv`): Cohen's kappa is 0.95 for the role (31/32), 0.87 for the entry point (29/32), 1.00 for X (32/32), 0.87 for R or L alone (30/32), 0.38 for R (27/32), 0.55 for L (25/32), and 0.56 for preservation support (24/32; all eight disagreements concern whether the field applies); pooled, 198/224 values (88.4%), mean kappa 0.74.
+
 ## Checks from the final data
 
 The following scripts read `final/data/contributions_all.csv` directly and require Python 3.10 or later with no external packages:

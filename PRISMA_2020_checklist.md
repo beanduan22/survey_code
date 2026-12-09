@@ -11,7 +11,7 @@ to this repository; `README.md` describes its files.
 | 4 | Objectives | Section 2.1 (RQ1 to RQ4). |
 | 5 | Eligibility criteria | Section 2.3 (inclusion and exclusion criteria, quality criteria); grouping for the syntheses in Section 3 and Tables 4 and 5. |
 | 6 | Information sources | Section 2.2 (OpenAlex, arXiv, Semantic Scholar, searched on 20 October 2026; backward and forward snowballing). |
-| 7 | Search strategy | Table 2 (strings, Boolean structure, fields); Section 2.3 (title-term and venue filters); package `search/`, `final/scripts/term_filters.py`. |
+| 7 | Search strategy | Table 2 (strings, Boolean structure, fields); Section 2.3 (title-term and venue filters); package `search/`, `final/screening/`. |
 | 8 | Selection process | Section 2.3: two independent screenings of titles and abstracts with agreement statistics; full-text assessment; automated title-term and venue filters (package `final/screening/`). |
 | 9 | Data collection process | Section 2.4: coding against the full text with a locator for every field; second-coder sample and re-check of the codes the insights rest on; adaptive evaluation coded by both authors for all defenses. |
 | 10a | Data items: outcomes | Section 2.4: outcome oracle (R, L, C, S, X, E, F), preservation support, adaptive evaluation. |
@@ -19,7 +19,7 @@ to this repository; `README.md` describes its files.
 | 11 | Study risk of bias assessment | Section 2.3: quality criteria QAC1 to QAC10, scored on full text, with a full-text check of every work below the threshold; re-scored records and score changes in package `final/fulltext/` (`rescored.csv`, `score_changes.csv`). |
 | 12 | Effect measures | Counts and proportions of coded contributions, with 95% Wilson intervals in Table 9; no effect sizes are pooled (Section 8, Measurement). |
 | 13a | Synthesis: eligibility for each synthesis | Sections 3 to 5: each contribution enters the group of its role and entry point (Tables 4 and 5). |
-| 13b | Synthesis: data preparation | Section 2.4 (unit of analysis, multi-label oracle codes); package `final/recompute.sh`. |
+| 13b | Synthesis: data preparation | Section 2.4 (unit of analysis, multi-label oracle codes); package `final/scripts/`. |
 | 13c | Synthesis: tabulation and display | Figure 1, Tables 4 to 7, Figure 3. |
 | 13d | Synthesis: methods | Descriptive counts over the coded fields with a narrative synthesis per group (Sections 3 to 5); evidence chain per group (Section 6.1, Table 6). |
 | 13e | Synthesis: heterogeneity | Comparison by system form and entry point (Sections 3 and 6.2, Table 7). |
@@ -43,7 +43,7 @@ to this repository; `README.md` describes its files.
 | 23d | Discussion: implications | Section 7 (challenges, opportunities, roadmap). |
 | 24a | Registration | The review was not registered. |
 | 24b | Protocol | No protocol was published before the review; Section 2 and the package give the criteria, quality rubric, and codebook. |
-| 24c | Amendments | Section 2.3: venue criterion E10 added after a first inclusion (snowballing paragraph). The title terms added after a first run, the re-scoring of the works below the quality threshold, and two later score changes are recorded in the package (`README.md`, `final/fulltext/`). |
-| 25 | Support | Not reported in the supplied manuscript. |
-| 26 | Competing interests | Not reported in the supplied manuscript. |
+| 24c | Amendments | Section 2.3: venue criterion E10 added after a first inclusion (snowballing paragraph). The title terms added after a first run, the re-scoring of the works below the quality threshold, and two later score changes are recorded in the package (`final/screening/phase2_extension_log.csv`, `final/fulltext/`). |
+| 25 | Support | Not reported in the manuscript. |
+| 26 | Competing interests | Not reported in the manuscript. |
 | 27 | Availability of data, code, and materials | Section 2 (footnote with the repository URL); this package holds the search strings and scripts, the merged search records, screening and full-text sheets, quality scores, coding sheets, data, and scripts. |
