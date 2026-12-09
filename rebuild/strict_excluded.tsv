@@ -1,0 +1,279 @@
+qid	citation_key	short_name	venue	reason
+E:agarwal2024codemirage	agarwal2024codemirage	CodeMirage security-request subset	arXiv'24	E6 preprint without a peer-reviewed version
+E:badcs2023	badcs2023	BadCS	arXiv'23	E6 preprint without a peer-reviewed version
+E:codeguard2024	codeguard2024	CodeGuard+	arXiv'24	E6 preprint without a peer-reviewed version
+E:deceptprompt2023	deceptprompt2023	DeceptPrompt	arXiv'23	E6 preprint without a peer-reviewed version
+E:degradeprompter2024	degradeprompter2024	DegradePrompter	arXiv'24	E6 preprint without a peer-reviewed version
+E:depa2025	depa2025	DePA	arXiv'25	E6 preprint without a peer-reviewed version
+E:doublebackdoored2024	doublebackdoored2024	Double Backdoored	arXiv'24	E6 preprint without a peer-reviewed version
+E:dpcode2025	dpcode2025	DP code-model study	arXiv'25	E6 preprint without a peer-reviewed version
+E:explainerbcsd2025	explainerbcsd2025	Explainer-BCSD	arXiv'25	E6 preprint without a peer-reviewed version
+E:funcfooler2022	funcfooler2022	FuncFooler	arXiv'22	E6 preprint without a peer-reviewed version
+E:guo2025codemirage	guo2025codemirage	CodeMirage	arXiv'25	E6 preprint without a peer-reviewed version
+E:hamer2024copy	hamer2024copy	Hamer et al.	IEEE SPW'24	E4/E5 workshop, companion, short-track, poster, or demo
+E:han2026enbecome	han2026enbecome	ENBECOME	arXiv'26	E6 preprint without a peer-reviewed version
+E:hubinger2024sleeper	hubinger2024sleeper	Sleeper Agents (code)	arXiv'24	E6 preprint without a peer-reviewed version
+E:khoury2023secure	khoury2023secure	Khoury et al.	SMC'23	E1 fewer than 8 pages (7)
+E:largescale2025vulnerabilities	largescale2025vulnerabilities	Large-scale GitHub	ICICS'25	QAC4-QAC10 below 80% (11/14)
+E:le2025signature	le2025signature	Code spectral-signature study	arXiv'25	E6 preprint without a peer-reviewed version
+E:liu2025yourai	liu2025yourai	Your AI, My Shell	arXiv'25	E6 preprint without a peer-reviewed version
+E:mt4dp2025	mt4dp2025	MT4DP	arXiv'25	E6 preprint without a peer-reviewed version
+E:mu2024codepurify	mu2024codepurify	CodePurify	arXiv'24	E6 preprint without a peer-reviewed version
+E:mu2025epshield	mu2025epshield	EP-Shield	arXiv'25	E6 preprint without a peer-reviewed version
+E:natgvd2025	natgvd2025	NatGVD	arXiv'25	E6 preprint without a peer-reviewed version
+E:nguyen2023graphcodeattack	nguyen2023graphcodeattack	GraphCodeAttack	arXiv'23	E6 preprint without a peer-reviewed version
+E:noir2026	noir2026	NOIR reconstruction measurement	arXiv'26	E6 preprint without a peer-reviewed version
+E:ramakrishnan2022backdoors	ramakrishnan2022backdoors	Ramakrishnan & A.	ICPR'22	QAC4-QAC10 below 80% (10/14)
+E:rtlbreaker2024	rtlbreaker2024	RTL-Breaker	DATE'25	E1 fewer than 8 pages (7)
+E:rubel2025generalized	rubel2025generalized	Generalized Adv.	AsiaCCS'25	QAC4-QAC10 below 80% (11/14)
+E:saber2024	saber2024	SABER	arXiv'24	E6 preprint without a peer-reviewed version
+E:secrepobench2025	secrepobench2025	SecRepoBench	arXiv'25	E6 preprint without a peer-reviewed version
+E:shahid2025llmcsec	shahid2025llmcsec	LLM-CSEC	arXiv'25	E6 preprint without a peer-reviewed version
+E:skillject2026	skillject2026	SkillJect	arXiv'26	E6 preprint without a peer-reviewed version
+E:spark2026	spark2026	SPARK	arXiv'26	E6 preprint without a peer-reviewed version
+E:springer2020strata	springer2020strata	STRATA	arXiv'20	E6 preprint without a peer-reviewed version
+E:transfer2024coding	transfer2024coding	Transfer attacks	ASE'24	E1 fewer than 8 pages (5)
+E:trojanedcm2023	trojanedcm2023	TrojanedCM	arXiv'23	E6 preprint without a peer-reviewed version
+E:wang2026realsec	wang2026realsec	RealSec-bench	arXiv'26	E6 preprint without a peer-reviewed version
+E:wei2022cocofuzzing	wei2022cocofuzzing	CoCoFuzzing	IEEE~TR'23	QAC4-QAC10 below 80% (10/14)
+E:xiao2026funpoison	xiao2026funpoison	FunPoison	arXiv'26	E6 preprint without a peer-reviewed version
+E:ye2025set	ye2025set	SET-Backdoor	arXiv'25	E6 preprint without a peer-reviewed version
+E:ye2025uncovering	ye2025uncovering	Rewrite-detect	AAAI'25	QAC4-QAC10 below 80% (11/14)
+N00504	wang2022robust	Normalize-and-Predict (N&P)	arXiv'22	E6 preprint without a peer-reviewed version
+N00574	zhang2020training	Zhang et al. (comment-generation data augmentation)	Internetware'20	E1 fewer than 8 pages (4)
+N00843	li2021making	Li et al. (Tigress transformations)	arXiv'21	E6 preprint without a peer-reviewed version
+N00965	tian2021generating	QMDP	QRS'21	QAC4-QAC10 below 80% (10/14)
+N01255	ji2022unlearnable	Unlearnable Code (Ji et al.)	SEKE'22	E1 fewer than 8 pages (6)
+N01339	wong2022deceiving	Wong et al. (adversarial binaries)	ICSME'22	QAC4-QAC10 below 80% (11/14)
+N01340	zhang2022adversarial	Zhang et al. (webshell)	CyberC'22	QAC4-QAC10 below 80% (10/14)
+N01438	chopra2022authattlyzer	AuthAttLyzer	ICCNS'22	QAC4-QAC10 below 80% (10/14)
+N01588	mondal2023robust	Mondal et al.	GenBench@EMNLP'23	E4/E5 workshop, companion, short-track, poster, or demo
+N01653	yu2023advulcode	AdVulCode	Electronics'23	QAC4-QAC10 below 80% (11/14)
+N01845	gao2023discrete	DaK	PLDI'23	QAC4-QAC10 below 80% (10/14)
+N01880	shirafuji2023exploring	Shirafuji et al.	arXiv'23	E6 preprint without a peer-reviewed version
+N01942	martin2023github	Martin & Ghosh	ETNCC'23	E1 fewer than 8 pages (6)
+N02035	yang2023zero	DetectGPT4Code	arXiv'23	E6 preprint without a peer-reviewed version
+N02077	wang2023enhancing	SecuCoGen	arXiv'23	E6 preprint without a peer-reviewed version
+N02141	majdinasab2023assessing	Majdinasab et al. (Copilot replication)	arXiv'23	E6 preprint without a peer-reviewed version
+N02314	toth2024llms	Toth et al.	SAFECOMP'24 Workshop	E4/E5 workshop, companion, short-track, poster, or demo
+N02376	song2024securesql	SecureSQL	EMNLP'24 Findings	QAC1 partly met (code is one of several subjects)
+N02476	elgedawy2025ocassionally	Elgedawy et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N02610	suresh2024watermarking	Suresh et al.	arXiv'24	E6 preprint without a peer-reviewed version
+N02651	siddiq2024regexdoseval	Re(gEx|DoS)Eval	ICSE-NIER'24	E4/E5 workshop, companion, short-track, poster, or demo
+N02826	pappu2024measuring	Pappu et al. (RLHF memorization)	ICLR'25	QAC4-QAC10 below 80% (11/14)
+N02883	wu2024codewmbench	CodeWMBench	ACM-TURC'24	E1 fewer than 8 pages (6)
+N02891	fang2024novel	Prompt-as-trigger (Fang et al.)	ICWS'24	QAC4-QAC10 below 80% (10/14)
+N03010	wu2024disguised	Wu & Sang (user-behaviour trigger backdoor)	arXiv'24	E6 preprint without a peer-reviewed version
+N03023	kazemi2024unlearning	Lya	arXiv'24	E6 preprint without a peer-reviewed version
+N03052	rahman2025automatic	Rahman et al. (LLM-generated code detection)	arXiv'25	E6 preprint without a peer-reviewed version
+N03070	hajipour2024hexacoder	HexaCoder	arXiv'24	E6 preprint without a peer-reviewed version
+N03161	ge2024demonstration	DICE	arXiv'24	E6 preprint without a peer-reviewed version
+N03224	liu2024from	SecCode	arXiv'24	E6 preprint without a peer-reviewed version
+N03467	katoh2024advul	AdVul	ACSAC Workshops'24	E4/E5 workshop, companion, short-track, poster, or demo
+N03981	andsternfeld2025typepilot	TypePilot	OMMM'25 Workshop	E4/E5 workshop, companion, short-track, poster, or demo
+N04015	xu2025codevision	CodeVision	arXiv'25	E6 preprint without a peer-reviewed version
+N04074	qu2025badcodeprompt	BadCodePrompt	ASE journal'25	QAC4-QAC10 below 80% (11/14)
+N04098	zhang2026robust	RoSeMary	arXiv'26 (v3; earlier v1 2025)	E6 preprint without a peer-reviewed version
+N04218	hinrichs2025impact	Hinrichs et al.	SANER-C'25	E4/E5 workshop, companion, short-track, poster, or demo
+N04219	rabin2025malicious	Rabin et al.	SANER-C'25	E4/E5 workshop, companion, short-track, poster, or demo
+N04298	lin2025robunfr	RobuNFR	arXiv'25	E6 preprint without a peer-reviewed version
+N04522	wang2025method	DWRAttack	CISCE'25	E1 fewer than 8 pages (7)
+N04681	li2025safegenbench	SafeGenBench	arXiv'25	E6 preprint without a peer-reviewed version
+N04690	saul2025scgagent	SCGAgent	arXiv'25	E6 preprint without a peer-reviewed version
+N04691	roh2025chain	Chain-of-Code Collapse	arXiv'25	E6 preprint without a peer-reviewed version
+N04852	li2025generalized	CodeGuard (watermark)	arXiv'25	E6 preprint without a peer-reviewed version
+N04858	fang2025smaller	Fang et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N04864	gulay2025mitigating	Gulay & Yilmaz	EuroS&PW'25	E4/E5 workshop, companion, short-track, poster, or demo
+N04924	zhang2026disappearing	Disappearing Ink	arXiv'26	E6 preprint without a peer-reviewed version
+N04970	bosnak2025explicit	Bosnak et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N04998	nie2025backdoor	Hybrid-trigger backdoor	QRS'25	QAC4-QAC10 below 80% (11/14)
+N05003	yin2025detecting	MIST	arXiv'25	E6 preprint without a peer-reviewed version
+N05076	qu2025simple	BPA (Bad Prompt Attack)	JSEP'25	QAC4-QAC10 below 80% (10/14)
+N05143	guo2026optimizing	CodeTracer	arXiv'25	E6 preprint without a peer-reviewed version
+N05172	acostabermejo2025automated	Acosta-Bermejo et al. (micro-behavior decomposition)	Appl. Sci.'25	QAC4-QAC10 below 80% (10/14)
+N05195	rozi2025fragmentfool	FragmentFool	PST'25	E1 fewer than 8 pages (6)
+N05276	swaraj2025detecting	Swaraj et al.	ICSME'25	E1 fewer than 8 pages (6)
+N05299	shukla2025security	Shukla et al.	ISTAS'25	QAC4-QAC10 below 80% (11/14)
+N05329	lee2025systematic	Lee et al. (PEFT)	arXiv'25	E6 preprint without a peer-reviewed version
+N05335	saleem2025prompting	Saleem et al.	UBMK'25	E1 fewer than 8 pages (6)
+N05386	liu2025pioneer	PIONEER	ASE Journal'26	QAC4-QAC10 below 80% (10/14)
+N05395	li2025investigating	SSCGuard	arXiv'25	E6 preprint without a peer-reviewed version
+N05419	jin2025guard	GUARD	SEKE'25	E1 fewer than 8 pages (6)
+N05500	li2025secure	Secure-Instruct	arXiv'25	E6 preprint without a peer-reviewed version
+N05545	uhm2025learnability	Uhm et al. (BinShot on obfuscated code)	SURE@CCS'25	E4/E5 workshop, companion, short-track, poster, or demo
+N05632	agrawal2025duolens	DuoLens	NeurIPS'25 WS	E4/E5 workshop, companion, short-track, poster, or demo
+N05634	improta2025detecting	Improta	ISSREW'25	E4/E5 workshop, companion, short-track, poster, or demo
+N05779	zhang2026legem	LEGEM LLM-generated adversarial ACFGs	IoT-J'26	QAC4-QAC10 below 80% (11/14)
+N05832	dong2025securing	PECKER	TrustCom'25	QAC4-QAC10 below 80% (11/14)
+N05835	qu2025scodegen	SCodeGen	TrustCom'25	QAC4-QAC10 below 80% (10/14)
+N05900	chae2025poster	Chae et al. (PEFT secure coders)	CCS'25 Poster	E4/E5 workshop, companion, short-track, poster, or demo
+N05920	zhao2025simple	ABCC	JIT'25	QAC4-QAC10 below 80% (11/14)
+N05963	park2026aware	Bifröst	arXiv'25	E6 preprint without a peer-reviewed version
+N06079	liang2025forgetting	Liang et al. (syntax-preserving unlearning)	arXiv'25	E6 preprint without a peer-reviewed version
+N06105	yang2025understanding	Yang et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N06115	haque2025secure	Haque et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N06159	lin2025code	Code Acrostic	arXiv'25	E6 preprint without a peer-reviewed version
+N06231	praneeth2025robust	Praneeth et al.	CICT'25	E1 fewer than 8 pages (7)
+N06261	wang2025reflection	Reflection-Driven Control (Reflex module)	arXiv'25	E6 preprint without a peer-reviewed version
+N06272	li2025cotdeceptor	CoTDeceptor	arXiv'25	E6 preprint without a peer-reviewed version
+N06278	li2025exploring	VenomRACG	arXiv'25	E6 preprint without a peer-reviewed version
+N06380	sriram2026improving	Sriram et al. (RAG + multi-tool repair)	arXiv'26	E6 preprint without a peer-reviewed version
+N06539	sugio2026jailbreak	Sugio and Ito (jailbreak-free malware generation)	IEEE Access'26	QAC4-QAC10 below 80% (10/14)
+N06597	jung2026advcodegen	AdvCodeGen	ICISC'25 (LNCS)	QAC4-QAC10 below 80% (11/14)
+N06664	ni2026shape	NEMO	IFIP AICT'26	QAC4-QAC10 below 80% (10/14)
+N06736	berdichevsky2026dream	SALSA	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N06739	siera2026team	Team Poznan (Hybrid GNN-CodeBERT)	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N06744	chen2026understanding	Gibberish bias	ACL'26 Findings	QAC4-QAC10 below 80% (10/14)
+N06749	patel2026transformertrio	TransformerTrio (SemEval-2026 Task 13)	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N06752	chandrasekar2026medhastra	MedHastra	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N06753	agrahari2026osint	Osint (SemEval-2026 Task 13)	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N06942	javidnia2026swarl	SWaRL	arXiv'26	E6 preprint without a peer-reviewed version
+N06999	shinde2026stelp	STELP	arXiv'26	E6 preprint without a peer-reviewed version
+N07000	zeng2026readability	RoFTCodeSum	arXiv'26	E6 preprint without a peer-reviewed version
+N07012	tessa2026secure	Tessa et al. (adversarial audit of secure code generation)	arXiv'26	E6 preprint without a peer-reviewed version
+N07077	tian2026robust	ArVD	Autom. Softw. Eng.'26	QAC4-QAC10 below 80% (11/14)
+N07116	raihan2026codeguard	CodeGuard / PromptShield	arXiv'26	E6 preprint without a peer-reviewed version
+N07151	nirob2026whitespaces	Nirob et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N07184	koohestani2026ast	AST-PAC	arXiv'26	E6 preprint without a peer-reviewed version
+N07200	yang2026autoregressive	Stream of Revision	arXiv'26	E6 preprint without a peer-reviewed version
+N07226	firouzi2026developers	Firouzi et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N07254	firouzi2026persistent	Firouzi & Ghafari	arXiv'26	E6 preprint without a peer-reviewed version
+N07261	liu2026mention	Liu et al. (malicious agent skills)	arXiv'26	E6 preprint without a peer-reviewed version
+N07269	wu2026secure	SecCoderX	arXiv'26	E6 preprint without a peer-reviewed version
+N07300	thang2026goodvibe	GoodVibe	arXiv'26	E6 preprint without a peer-reviewed version
+N07301	yu2026seccodeprm	SecCodePRM	arXiv'26	E6 preprint without a peer-reviewed version
+N07303	liu2026improving	Liu et al. (perturbation-aware fine-tuning)	arXiv'26	E6 preprint without a peer-reviewed version
+N07367	thornton2026adversarial	Thornton et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N07409	ba2026ciber	CIBER (direct injection/backdoor prompts)	arXiv'26	E6 preprint without a peer-reviewed version
+N07447	quan2026learning	SRCode (Vul2Safe)	arXiv'26	E6 preprint without a peer-reviewed version
+N07489	mukherjee2026inference	SOSecure	ICLR'26 WS	E4/E5 workshop, companion, short-track, poster, or demo
+N07512	saebo2026asymmetric	Saebo et al. (asymmetric goal drift)	ICLR'26 WS	E4/E5 workshop, companion, short-track, poster, or demo
+N07598	shan2026dont	Shan et al. (OpenClaw)	arXiv'26	E6 preprint without a peer-reviewed version
+N07599	pandey2026secure	Pandey & Kumar	IEEE Software'26	QAC4-QAC10 below 80% (10/14)
+N07605	zago2026repoguard	RepoGuard	ICICT'26	QAC4-QAC10 below 80% (11/14)
+N07693	liu2026trojans	Trojan's Whisper (guidance injection)	arXiv'26	E6 preprint without a peer-reviewed version
+N07737	sabir2026teaming	Multi-LLMSecCodeEval	arXiv'26	E6 preprint without a peer-reviewed version
+N07895	lee2026codeenhancer	CodeEnhancer	KBS'26	QAC4-QAC10 below 80% (10/14)
+N07917	qu2026supply	PoisonedSkills (DDIPE)	arXiv'26	E6 preprint without a peer-reviewed version
+N07924	wang2026secpi	SecPI	arXiv'26	E6 preprint without a peer-reviewed version
+N07949	liu2026robustness	Liu et al.	EMSE'26	QAC4-QAC10 below 80% (10/14)
+N08011	tihanyi2026hidden	CodeT5-JSA (LLM-NodeJS)	LLM4Code@ICSE'26	E4/E5 workshop, companion, short-track, poster, or demo
+N08016	grigorenko2026protecting	Grigorenko et al. (DP Mellum)	IDE'26	E1 fewer than 8 pages (6)
+N08029	rao2026acoda	Acoda	ICSE'26 Companion	E4/E5 workshop, companion, short-track, poster, or demo
+N08062	liu2026structural	Liu et al. (CoT structural anchors)	arXiv'26	E6 preprint without a peer-reviewed version
+N08106	nie2026matrix	MATRIX	arXiv'26	E6 preprint without a peer-reviewed version
+N08110	sandoval2026surgical	Sandoval et al. (steering vectors)	arXiv'26	E6 preprint without a peer-reviewed version
+N08161	liu2026advgen	AdvGen-X	EMSE'26	QAC4-QAC10 below 80% (11/14)
+N08288	spracklen2026llm	Adaptive Unlearning (AU)	arXiv'26	E6 preprint without a peer-reviewed version
+N08339	steinberg2026mosaic	MOSAIC-Bench	arXiv'26	E6 preprint without a peer-reviewed version
+N08459	ge2026probing	Ge et al. (test-generation privacy probe)	arXiv'26	E6 preprint without a peer-reviewed version
+N08491	qu2026overeager	OverEager-Bench	arXiv'26	E6 preprint without a peer-reviewed version
+N08542	kharma2026enhancing	MA-CoT	arXiv'26	E6 preprint without a peer-reviewed version
+N08576	kanchinadam2026same	Kanchinadam et al. (equivalent schemas)	aiDM'26	QAC4-QAC10 below 80% (11/14)
+N08586	tran2026poison	Poison-with-Style (PwS)	arXiv'26	E6 preprint without a peer-reviewed version
+N08601	qu2026snare	SNARE	arXiv'26	E6 preprint without a peer-reviewed version
+N08617	sternfeld2026minimal	Sternfeld et al. (prompt fragility)	arXiv'26	E6 preprint without a peer-reviewed version
+N08618	hsu2026harmless	NPA (Neutral Prompting Attack)	arXiv'26	E6 preprint without a peer-reviewed version
+N08732	tai2026security	Tri-Audit (prompt hardening limits)	arXiv'26	E6 preprint without a peer-reviewed version
+N08734	chen2026learn	TSP	arXiv'26	E6 preprint without a peer-reviewed version
+N08788	guo2026malskillbench	MalSkillBench	arXiv'26	E6 preprint without a peer-reviewed version
+N08808	zheng2026llms	Zheng et al. (Rust crates)	arXiv'26	E6 preprint without a peer-reviewed version
+N08833	orbe2026context	Del Orbe et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N08837	zhang2026mpc	MPC-Patch-Bench	arXiv'26	E6 preprint without a peer-reviewed version
+N08857	zhang2026grammar	CodeSpear	arXiv'26	E6 preprint without a peer-reviewed version
+N08878	meeus2026detecting	Meeus et al. (functional memorization)	arXiv'26	E6 preprint without a peer-reviewed version
+N08883	memarzadehsaghezi2026secrl	SecRL-Prune	CODASPY'26	QAC4-QAC10 below 80% (11/14)
+N08898	kim2026skillmutator	SkillMutator	arXiv'26	E6 preprint without a peer-reviewed version
+N08936	xu2026activating	BRACE	arXiv'26	E6 preprint without a peer-reviewed version
+N08962	lin2026phantomskill	PhantomSkill (VulMask)	arXiv'26	E6 preprint without a peer-reviewed version
+N08963	cheng2026codesentinel	CodeSentinel	arXiv'26	E6 preprint without a peer-reviewed version
+N09132	andlee2026prompt	Prompt-ensemble backdoor (KCSA)	J. KCSA'26	QAC4-QAC10 below 80% (10/14)
+N09693	botacin2023gpthreats	GPThreats-3	IEEE SPW'23	E4/E5 workshop, companion, short-track, poster, or demo
+N09716	ke2023discriminating	Li et al.	arXiv'23	E6 preprint without a peer-reviewed version
+N09786	bukhari2023distinguishing	Bukhari et al.	SCORED@CCS'23	E4/E5 workshop, companion, short-track, poster, or demo
+N09843	yamagishi2024analysis	Yamagishi et al. (Japanese vs. English prompts)	MADWeb'24	QAC4-QAC10 below 80% (10/14)
+N10022	heibel2024mapping	MaPP	arXiv'24	E6 preprint without a peer-reviewed version
+N10083	nunez2024autosafecoder	AutoSafeCoder	arXiv'24	E6 preprint without a peer-reviewed version
+N10151	suh2024empirical	Suh et al. (AI-code detection study)	arXiv'24	E6 preprint without a peer-reviewed version
+N10204	bulla2024ex	EX-CODE	Information'24	QAC4-QAC10 below 80% (11/14)
+N10267	wang2025insights	Wang et al. (license violation risks)	IJSI'25	QAC4-QAC10 below 80% (10/14)
+N10308	zhang2025code	Zhang et al. (hybrid detection and repair)	ICIC'25	QAC4-QAC10 below 80% (10/14)
+N10392	wang2025rtlmarker	RTLMarker	ASP-DAC'25	E1 fewer than 8 pages (6)
+N10396	choi2025attributing	Choi and Mohaisen (ChatGPT code attribution)	TDSC'25	QAC4-QAC10 below 80% (11/14)
+N10506	zeng2025inducing	Hackode	arXiv'25	E6 preprint without a peer-reviewed version
+N10547	jahanshahi2025cracks	Cracks in The Stack	LLM4Code'25	E4/E5 workshop, companion, short-track, poster, or demo
+N10636	altiero2025securing	PatchitPy	DSN-W'25	E4/E5 workshop, companion, short-track, poster, or demo
+N10641	armstrong2025artificially	Armstrong et al. (Copilot vulnerability prevention)	SVCC'25	E1 fewer than 8 pages (6)
+N10651	sajadi2025safe	Sajadi et al. (SWE-bench patch security)	arXiv'25	E6 preprint without a peer-reviewed version
+N10667	kozak2025developer	Kozak et al.	arXiv'25	E6 preprint without a peer-reviewed version
+N10668	yu2025mixture	MoC	arXiv'25	E6 preprint without a peer-reviewed version
+N10685	chua2025running	CIRCLE	arXiv'25	E6 preprint without a peer-reviewed version
+N10758	blyth2025static	SelectIssue (static-analysis feedback)	SCAM'25	QAC4-QAC10 below 80% (11/14)
+N10847	guo2025bluecodeagent	BlueCodeAgent	arXiv'25	E6 preprint without a peer-reviewed version
+N10888	vallez2025from	Vallez et al. (PE/ME)	arXiv'25	E6 preprint without a peer-reviewed version
+N10911	xia2025taught	Xia & Alalfi (secure-data curation)	arXiv'25	E6 preprint without a peer-reviewed version
+N10918	li2025gensiac	Li et al. (LLM IaC security awareness)	arXiv'25	E6 preprint without a peer-reviewed version
+N10925	bifolco2025codegenlink	CodeGenLink	ASE'25 Tool	E4/E5 workshop, companion, short-track, poster, or demo
+N10936	cheng2025cfceval	CFCEval	arXiv'25	E6 preprint without a peer-reviewed version
+N10950	patir2026dualgauge	DualGauge	arXiv'26	E6 preprint without a peer-reviewed version
+N10987	zhao2026vibe	SusVibes	arXiv'26	E6 preprint without a peer-reviewed version
+N10992	bowers2025analyzing	Bowers et al. (MAS code injection)	ICMLA'25	E1 fewer than 8 pages (6)
+N11020	sahoo2026compliance	SPACI / AST-ASIP	arXiv'26	E6 preprint without a peer-reviewed version
+N11055	wang2025ai	Wang et al. (AIGCode in the wild)	arXiv'25	E6 preprint without a peer-reviewed version
+N11117	niceforo2026evaluating	Niceforo and Cukurtepe (LLM-generated Java apps)	IJACSA'26	QAC4-QAC10 below 80% (11/14)
+N11246	s2026semeval	UdayThalavesh (CodeBERT detector)	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N11258	alharby2026rave	RAVE-Code	CMC'26	QAC4-QAC10 below 80% (11/14)
+N11263	malloy2026assessing	Malloy & Bissyande	arXiv'26	E6 preprint without a peer-reviewed version
+N11402	zhang2026lightweight	SecGenEval-PS	arXiv'26	E6 preprint without a peer-reviewed version
+N11452	zheng2026just	JustAsk	arXiv'26	E6 preprint without a peer-reviewed version
+N11457	marri2026constitutional	CSDD	arXiv'26	E6 preprint without a peer-reviewed version
+N11473	kordonsky2026extracting	FSTab	arXiv'26	E6 preprint without a peer-reviewed version
+N11479	do2026evaluating	Do et al. (smart contracts)	arXiv'26	E6 preprint without a peer-reviewed version
+N11574	cheng2026detect	DRV (EduCollab)	arXiv'26	E6 preprint without a peer-reviewed version
+N11595	guo2026code	DCAN	arXiv'26	E6 preprint without a peer-reviewed version
+N11731	liu2026debt	Liu et al. (AI debt in the wild)	arXiv'26	E6 preprint without a peer-reviewed version
+N11774	blain2026broken	Broken by Default (COBALT)	arXiv'26	E6 preprint without a peer-reviewed version
+N11813	yardim2026ai	Yardim et al. (password storage with AI assistants)	CHI'26	QAC1 partly met (code is one of several subjects)
+N11842	dihan2026llmsniffer	LLMSniffer	arXiv'26	E6 preprint without a peer-reviewed version
+N11875	rabbi2026insights	Rabbi et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N11927	chauhan2026ucsc	UCSC-NLP multi-view detector	SemEval'26	E4/E5 workshop, companion, short-track, poster, or demo
+N11935	elsayed2026empirical	Elsayed and Fulton (crypto Rust)	arXiv'26	E6 preprint without a peer-reviewed version
+N11947	chen2026scaffold	SCAFFOLD-CEGIS	ICAIBD'26	E1 fewer than 8 pages (7)
+N11981	jahromi2026fixing	Soltanian Fard Jahromi et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N11987	liu2026secureforge	SecureForge audit	arXiv'26	E6 preprint without a peer-reviewed version
+N11998	liu2026trust	Dependency Steering	arXiv'26	E6 preprint without a peer-reviewed version
+N12010	li2026usability	U-Sploit (UPAttack)	arXiv'26	E6 preprint without a peer-reviewed version
+N12031	qin2026evaluating	Qin et al. (LLM C code on CHERI)	CSCWD'26	E1 fewer than 8 pages (6)
+N12036	yan2026coding	AuthBench / Sufficiency-Tightness Decomposition	arXiv'26	E6 preprint without a peer-reviewed version
+N12078	morkonda2026security	Morkonda et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N12082	kharma2026empirical	WA-0CoT	arXiv'26	E6 preprint without a peer-reviewed version
+N12134	lu2026from	Lu et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N12136	egli2026compare	Egli and Balebako (human vs. LLM code framework)	arXiv'26	E6 preprint without a peer-reviewed version
+N12146	hu2026saber	SABER (embedded injection)	arXiv'26	E6 preprint without a peer-reviewed version
+N12176	wang2026safecoderl	SafeCodeRL	Sensors'26	QAC4-QAC10 below 80% (11/14)
+N12290	deng2026understanding	VibeVulns	arXiv'26	E6 preprint without a peer-reviewed version
+N12345	siddiq2026empirical	Siddiq et al. (security calibration)	arXiv'26	E6 preprint without a peer-reviewed version
+N12697	jia2024enhancing	FuncFooler (gradient-guided)	EMNLP'24 Findings	QAC4-QAC10 below 80% (11/14)
+N12954	hillah2026bayesian	CQS-calibrated slopsquat detector	arXiv'26	E6 preprint without a peer-reviewed version
+N13382	awal2026model	Awal et al. (compression vs. robustness)	arXiv'26	E6 preprint without a peer-reviewed version
+N13422	abedini2025masksql	MaskSQL	arXiv'25	E6 preprint without a peer-reviewed version
+N13431	chen2025red	SWExploit	arXiv'25	E6 preprint without a peer-reviewed version
+N13445	lyu2026understanding	Lyu et al. (MAS mutation testing)	arXiv'26	E6 preprint without a peer-reviewed version
+N13464	xie2026queryipi	QueryIPI	arXiv'25	E6 preprint without a peer-reviewed version
+N13518	alexopoulos2026measuring	Alexopoulos et al.	arXiv'26	E6 preprint without a peer-reviewed version
+N13524	lorenzo2026poisoned	Guzmán Lorenzo (poisoned identifiers)	arXiv'26	E6 preprint without a peer-reviewed version
+N13530	rabbi2026hej	HEJ-Robust	AIware'26	E1 fewer than 8 pages (5)
+N13668	patir2025fortifying	GRASP	arXiv'25	E6 preprint without a peer-reviewed version
+N13671	rawal2025benchmarking	MT-Sec	arXiv'25	E6 preprint without a peer-reviewed version
+N13681	khanmohammadi2026wildcode	WildCode	arXiv'25	E6 preprint without a peer-reviewed version
+N13885	song2023milo	Milo	COMPSAC'23	QAC4-QAC10 below 80% (10/14)
+N13964	sahitaj2025utilising	Sahitaj et al. (Perpetrator/Victim)	BTW'25	QAC4-QAC10 below 80% (10/14)
+N14126	guo2025multi	ShanghaiTect	IEEE BigData'25	QAC4-QAC10 below 80% (10/14)
+N14306	ding2025damit	DaMiT-SQL	CASCON'25	E1 fewer than 8 pages (6)
+N14380	ramachandra2026detecting	Ramachandra et al. (AICodeDetector)	SIGCSE TS'26	E1 fewer than 8 pages (7)
+N14396	nguyen2026rag	Nguyen et al. (link-injection RACG poisoning)	SANER'26	E1 fewer than 8 pages (6)
+N14427	dectotlemonnierdegouville2026ai	Dectot-Le Monnier de Gouville et al.	MSR'26	E1 fewer than 8 pages (5)
+N14460	serafini2025exploring	Serafini et al. (manipulated ChatGPT)	CHI'25	QAC1 partly met (code is one of several subjects)
+N14487	liguori2026drivers	Liguori et al. (security-aware data curation factorial study)	DSN-W'26	E4/E5 workshop, companion, short-track, poster, or demo
+N14523	bukenbayev2026comparative	Comparative AI vs. human Python security (CSS)	IEEE SIST'26	E1 fewer than 8 pages (7)
+N14658	jacobsen2021optimization	Jacobsen et al. (optimization evasion)	Checkmate@CCS'21	E4/E5 workshop, companion, short-track, poster, or demo

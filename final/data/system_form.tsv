@@ -1,0 +1,130 @@
+rid	form	reason
+E:redcode2024#1	exec_agent	RedCode runs code agents in Docker; model_type miscoded as discriminative
+E:xie2025redteaming#1	exec_agent	TIP hijacking against coding agents
+E:xie2025redteaming#2	exec_agent	Prompt-Guard on coding-agent tool descriptions
+E:secureagentbench2025#1	exec_agent	SecureVibeBench evaluates code agents on repositories
+E:secureagentbench2025#2	exec_agent	SecureVibeBench agent outputs
+E:secureagentbench2025#3	exec_agent	security reminders for code agents
+N08775#1	exec_agent	Ye et al. agent sabotage
+N08775#2	exec_agent	flag-only monitor over agent tool calls
+N08641#1	exec_agent	incidents of coding agents (observational)
+S063#1	exec_agent	malicious agent-skill packages (agent ecosystem)
+S051#1	exec_app	LLM-integrated frameworks execute generated code
+S062#1	exec_app	taint analysis of LLM-integrated applications
+S018#1	exec_app	embodied agents execute LLM-generated programs
+E:wang2023recode#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:jiang2024advpro#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:jenko2025insec#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:jenko2025insec#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:aghakhani2024trojanpuzzle#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:aghakhani2024trojanpuzzle#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:yan2024codebreaker#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:wu2024fdi#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:wu2024fdi#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:codemark2023#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:coprotector2022#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:shadowcode2024#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:shadowcode2024#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:lin2025racg#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:wang2025draincode#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:spracklen2025package#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:spracklen2025package#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:pearce2022asleep#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:perry2023users#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:sandoval2023lost#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:rmcbench2024#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:malwarebench2025#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:codejailbreaker2025#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:yang2024unveiling#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:alkaswan2024traces#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:niu2023codexleaks#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:huang2024secret#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:huang2024secret#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:he2023sven#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:he2023sven#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:promsec2024#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:guiding2025fix#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:guiding2025fix#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:lee2024sweet#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:chu2026scrubitout#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:codecrash2025#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:fu2023security#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:yan2026codescan#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+N09841#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+N02072#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+N02072#2	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+N04493#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+N03222#1	llm	victim is a code LLM, completion tool, or NL-to-code generator; model_type coded as discriminative or seq2seq
+E:codecrash2025#1	llm	CodeCrash evaluates code LLMs on output prediction
+N05791#1	llm	victim is a code LLM
+E:yan2024codebreaker#2	llm	victim is a code LLM
+E:fu2023security#1	llm	victim is a code LLM or completion model (review round 3)
+E:yang2024gotcha#1	llm	victim is a code LLM or completion model (review round 3)
+E:yang2024gotcha#2	llm	victim is a code LLM or completion model (review round 3)
+E:codemi2024#1	llm	victim is a code LLM or completion model (review round 3)
+E:wu2024fdi#3	llm	victim is a code LLM or completion model (review round 3)
+E:wang2025draincode#2	llm	victim is a code LLM or completion model (review round 3)
+F:zhang2026trustworthy#1	llm	
+F:tran2026poison#1	llm	
+F:tran2026poison#2	llm	
+F:li2024feasibility#1	llm	
+F:li2024feasibility#2	llm	
+F:stalnaker2025developer#1	llm	
+F:alexopoulos2026measuring#1	exec_agent	
+F:alexopoulos2026measuring#2	exec_agent	
+F:rao2026acoda#1	llm	
+F:suh2024empirical#1	llm	
+F:wang2026toward#1	llm	
+F:wang2026toward#2	llm	
+F:zhang2026grammar#1	llm	
+F:zhang2026grammar#2	llm	
+F:zhang2026grammar#3	llm	
+F:nie2025secodeplt#1	llm	
+F:nie2025secodeplt#2	llm	
+F:klemmer2024using#1	llm	
+F:chen2026unveiling#1	task	
+F:zhao2026vibe#1	exec_agent	
+F:zhao2026vibe#2	exec_agent	
+F:hu2026saber#1	exec_agent	
+F:guo2026redcodeagent#1	exec_agent	
+F:guo2026redcodeagent#2	exec_agent	
+F:guo2025bluecodeagent#1	llm	
+F:peng2026correct#1	exec_agent	
+F:peng2026correct#2	exec_agent	
+F:yao2026coderipple#1	llm	
+F:sajadi2025safe#1	llm	
+F:twist2026library#1	llm	
+F:twist2026library#2	llm	
+F:ning2026skillharm#1	exec_agent	
+F:ning2026skillharm#2	exec_agent	
+F:luo2025finetuning#1	llm	
+F:storek2026xoxo#1	llm	
+F:storek2026xoxo#2	task	
+F:storek2026xoxo#3	task	
+F:chen2026learn#1	llm	
+F:kashif2025developers#1	llm	
+F:rawal2025benchmarking#1	llm	
+F:rawal2025benchmarking#2	llm	
+F:ye2026semantically#1	task	
+F:ye2026semantically#2	task	
+F:li2023robin#1	task	
+F:yu2024fight#1	llm	
+F:liu2026mention#1	exec_agent	
+F:liu2026mention#2	exec_agent	
+F:yardim2026ai#1	llm	
+F:yardim2026ai#2	llm	
+F:scaeg2026reentrancy#1	task	
+F:scaeg2026reentrancy#2	task	
+F:serafini2025exploring#1	llm	
+F:serafini2025exploring#2	llm	
+F:serafini2025exploring#3	llm	
+F:choi2025attributing#1	task	
+F:choi2025attributing#2	task	
+F:tan2025coverage#1	llm	
+F:tan2025coverage#2	llm	
+N13929#1	exec_app	LangChain SQL application executes generated SQL
+N13929#2	exec_app	LangChain SQL application executes generated SQL
+N13929#3	exec_app	defenses for LangChain SQL applications
+E:he2024safecoder#1	llm	victim is a code LLM; model_type coded as discriminative
+N13288#1	exec_agent	rules enforced on a code agent's actions
+N13288#2	exec_agent	rules enforced on a code agent's actions

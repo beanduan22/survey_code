@@ -1,0 +1,130 @@
+rid,short_name,defense_group,first_author,second_author,final
+F:alexopoulos2026measuring#2,Metadata redaction debiasing (D-1/D-2) a,input-robustness defense,no,no,no
+E:jenko2025insec#2,INSEC filtering controls,input-robustness defense,yes,yes,yes
+E:moaa2024#2,MOAA adversarial fine-tuning,input-robustness defense,no,no,no
+F:tan2025coverage#2,CHT mitigation,input-robustness defense,no,no,no
+N02072#2,RADAR-Defense,input-robustness defense,no,no,no
+F:zhang2026grammar#2,CodeShield,input-robustness defense,yes,yes,yes
+F:zhang2026grammar#3,Safe-DPO,input-robustness defense,no,no,no
+E:bielik2020adversarial#2,Abstention and representation refinement,robustness defense,no,no,no
+E:codecrash2025#2,CodeCrash comment-ignoring prompt,robustness defense,no,no,no
+N04780#2,SLODA adversarial fine-tuning,robustness defense,no,no,no
+N01763#1,CREAM,robustness defense,no,no,no
+N03072#1,Forsee,robustness defense,no,no,no
+S057#1,SeGra,robustness defense,no,no,no
+E:huang2025iterative#2,ITGen adversarial fine-tuning,robustness defense,no,no,no
+E:li2022ropgen#2,RoPGen,robustness defense,no,no,no
+F:li2023robin#1,Robin,robustness defense,no,no,no
+N03217#2,AaceGEN adversarial fine-tuning,robustness defense,no,no,no
+E:liu2023contrabert#1,ContraBERT,robustness defense,no,no,no
+E:na2023dip#2,DIP adversarial training,robustness defense,no,no,no
+E:pelican2023#2,PELICAN adaptive hardening,robustness defense,no,no,no
+F:scaeg2026reentrancy#2,VoteRD,robustness defense,no,no,no
+F:storek2026xoxo#3,GCGS adversarial fine-tuning,robustness defense,no,no,no
+E:tian2023coda#2,CODA,robustness defense,no,no,no
+N03216#1,MARVEL,robustness defense,no,no,no
+N04259#2,VRTG adversarial fine-tuning,robustness defense,no,no,no
+N11379#2,AttaCode adversarial fine-tuning,robustness defense,no,no,no
+E:yang2022natural#2,ALERT,robustness defense,no,no,no
+N02271#2,CodeTAE adversarial fine-tuning,robustness defense,no,no,no
+N02998#2,CARL adversarial fine-tuning,robustness defense,no,no,no
+N04783#1,CausalCode,robustness defense,no,no,no
+E:yefet2020adversarial#2,DAMP mitigation evaluation,robustness defense,no,no,no
+E:zhang2020generating#2,MHM,robustness defense,no,no,no
+E:zhang2022carrot#2,CARROT,robustness defense,no,no,no
+N01639#2,CloneGen adversarial training,robustness defense,no,no,no
+E:zhou2022accent#2,ACCENT masked training,robustness defense,no,no,no
+E:aghakhani2024trojanpuzzle#2,TrojanPuzzle fine-pruning,poison/backdoor defense,no,no,no
+E:backdoors2025summarizers#2,Low-rate backdoor spectral screening,poison/backdoor defense,no,no,no
+N08835#2,ScanNBT,poison/backdoor defense,no,no,no
+E:li2023multitarget#2,Multi-target model repair,poison/backdoor defense,no,no,no
+E:li2024codepoisoner#2,CodeDetector,poison/backdoor defense,no,no,no
+N02460#2,BSemRE robustness training,poison/backdoor defense,no,no,no
+E:sun2023badcode#2,BADCODE screening evaluation,poison/backdoor defense,no,no,no
+E:sun2025elibadcode#1,EliBadCode,poison/backdoor defense,no,no,no
+E:sun2025killbadcode#1,KillBadCode,poison/backdoor defense,no,no,no
+F:tran2026poison#2,PwS defense evaluation,poison/backdoor defense,yes,yes,yes
+E:transferable2026backdoor#2,STAB screening evaluation,poison/backdoor defense,no,no,no
+E:wan2022yousee#2,SS eval (code search),poison/backdoor defense,no,no,no
+E:wu2024fdi#3,FDI screening evaluation,poison/backdoor defense,no,no,no
+E:yan2024codebreaker#2,CodeBreaker screening evaluation,poison/backdoor defense,yes,yes,yes
+E:yan2026codescan#1,CodeScan,poison/backdoor defense,no,no,no
+E:yang2024afraidoor#2,AFRAIDOOR screening evaluation,poison/backdoor defense,no,no,no
+N04493#1,DeCE,poison/backdoor defense,no,no,no
+N07242#1,SCD,poison/backdoor defense,no,no,no
+F:ye2026semantically#2,SPBT normalization countermeasures,poison/backdoor defense,no,no,no
+F:guo2026redcodeagent#2,LlamaFirewall and LlamaGuard-3-8B guardr,runtime-context defense,no,no,no
+S062#1,TaintP2X,runtime-context defense,no,no,no
+F:liu2026mention#2,Skill detection pipeline,runtime-context defense,no,no,no
+F:ning2026skillharm#2,Skill scanners,runtime-context defense,no,no,no
+N13929#3,LangShield,runtime-context defense,no,no,no
+F:peng2026correct#2,FCV safety system prompt,runtime-context defense,no,no,no
+E:shadowcode2024#2,ShadowCode context screening and removal,runtime-context defense,no,no,no
+E:wang2025draincode#2,DrainCode context screening,runtime-context defense,no,no,no
+N13288#1,AgentSpec (manual rules),runtime-context defense,no,no,no
+N13288#2,AgentSpec (LLM-generated rules),runtime-context defense,no,no,no
+S063#1,MalSkills,runtime-context defense,no,no,no
+E:xie2025redteaming#2,TIP guard-model evaluation,runtime-context defense,no,no,no
+N08775#2,Flag-only LLM monitor (human oversight),runtime-context defense,no,no,no
+F:chen2026learn#1,TSP,generation-security defense,no,no,no
+N08040#1,Dai et al. (SVEN/SafeCoder/CodeGuard+/PromSec re-evaluation),generation-security defense,no,no,no
+E:fu2023security#2,Copilot Chat scanner-feedback repair,generation-security defense,no,no,no
+S042#1,"AI Control protocols (trusted editing, untrusted monitoring)",generation-security defense,yes,yes,yes
+E:guiding2025fix#1,Scan-and-repair,generation-security defense,no,no,no
+F:guo2025bluecodeagent#1,BlueCodeAgent,generation-security defense,no,no,no
+N04635#1,DiSCo + LPO,generation-security defense,no,no,no
+E:he2023sven#1,SVEN,generation-security defense,no,no,no
+E:he2024safecoder#1,SafeCoder,generation-security defense,no,no,no
+N06534#1,SecFSM,generation-security defense,no,no,no
+N07997#1,DeepGuard,generation-security defense,no,no,no
+N09848#1,INDICT,generation-security defense,no,yes,no
+N03079#1,CoSec,generation-security defense,no,no,no
+N05901#1,CodeGuarder,generation-security defense,no,no,no
+S038#1,PackMonitor,generation-security defense,no,no,no
+F:nie2025secodeplt#2,SeCodePLT security reminder,generation-security defense,yes,no,no
+N11346#1,Oh et al. UI countermeasures,generation-security defense,no,no,no
+E:promsec2024#1,PromSec,generation-security defense,no,no,no
+F:rawal2025benchmarking#2,MT-Sec security-policy prompting,generation-security defense,no,no,no
+E:secureagentbench2025#3,SecureVibeBench security reminders,generation-security defense,no,no,no
+F:serafini2025exploring#2,Security prompt and AI warning (MS),generation-security defense,no,yes,no
+F:serafini2025exploring#3,"Security prompt, AI warning, and guidelines (MG)",generation-security defense,no,no,no
+N05631#1,RESCUE,generation-security defense,no,no,no
+E:spracklen2025package#2,Package-hallucination mitigation,generation-security defense,no,no,no
+E:tony2024prompting#1,Prompting-technique security study,generation-security defense,no,no,no
+F:twist2026library#2,Library-hallucination mitigation,generation-security defense,no,no,no
+F:wang2026toward#2,SecAwareCoder,generation-security defense,no,no,no
+N03367#1,ProSec,generation-security defense,no,no,no
+F:yardim2026ai#2,Explicit security instructions,generation-security defense,yes,no,no
+N12332#1,SmartCoder-R1,generation-security defense,no,no,no
+N09841#1,SecCoder,generation-security defense,no,no,no
+F:zhang2026trustworthy#1,LeVer,generation-security defense,no,no,no
+N05502#1,SecureCoder,generation-security defense,no,no,no
+F:zhao2026vibe#2,SusVibes mitigations,generation-security defense,no,no,no
+E:huang2024secret#2,Credential suggestion blocking,privacy defense,no,yes,no
+F:luo2025finetuning#1,Luo,privacy defense,no,no,no
+E:privcode2026#1,PrivCode,privacy defense,no,no,no
+E:yang2024gotcha#2,Gotcha decoding mitigation,privacy defense,no,no,no
+N14545#2,CodeIPPrompt fine-tuning,privacy defense,no,no,no
+N14545#3,CodeIPPrompt token filtering,privacy defense,no,no,no
+N08026#1,DuCodeMark,provenance/unlearning,yes,yes,yes
+F:choi2025attributing#1,Choi and Mohaisen (attribution),provenance/unlearning,no,no,no
+F:choi2025attributing#2,Choi and Mohaisen (binary classifier),provenance/unlearning,no,no,no
+E:chu2026scrubitout#1,Scrub It Out,provenance/unlearning,no,no,no
+N09116#1,PuzzleMark,provenance/unlearning,yes,yes,yes
+E:jiang2025prod#1,PROD,provenance/unlearning,yes,yes,yes
+E:lee2024sweet#1,SWEET,provenance/unlearning,no,no,no
+N02136#1,ToSyn,provenance/unlearning,yes,yes,yes
+E:li2024acw#1,ACW,provenance/unlearning,yes,yes,yes
+N05075#1,CodeMark (TDSC),provenance/unlearning,yes,yes,yes
+N12339#1,DualCodeDetect,provenance/unlearning,no,no,no
+N13203#1,MCGMark,provenance/unlearning,no,no,no
+N03875#2,DroidDetect,provenance/unlearning,no,no,no
+F:rao2026acoda#1,Acoda,provenance/unlearning,no,no,no
+E:shi2025betweenlines#1,DetectCodeGPT,provenance/unlearning,no,no,no
+F:suh2024empirical#1,AI-generated code detection,provenance/unlearning,no,no,no
+S004#1,CodeGPTSensor,provenance/unlearning,no,no,no
+N02745#1,SrcMarker,provenance/unlearning,yes,yes,yes
+F:yao2026coderipple#1,CodeRipple,provenance/unlearning,no,no,no
+N03877#1,CLMTracing,provenance/unlearning,yes,yes,no
+E:codemark2023#1,CodeMark,provenance,yes,yes,yes
+E:coprotector2022#1,CoProtector,provenance,no,no,no
