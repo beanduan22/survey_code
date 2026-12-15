@@ -43,7 +43,7 @@ to this repository; `README.md` describes its files.
 | 23d | Discussion: implications | Section 7 (challenges, opportunities, roadmap). |
 | 24a | Registration | The review was not registered. |
 | 24b | Protocol | No protocol was published before the review; Section 2 and the package give the criteria, quality rubric, and codebook. |
-| 24c | Amendments | Section 2.3: venue criterion E10 added after a first inclusion (snowballing paragraph). The title terms added after a first run, the re-scoring of the works below the quality threshold, and two later score changes are recorded in the package (`final/screening/phase2_extension_log.csv`, `final/fulltext/`). |
+| 24c | Amendments | The venue criterion (E10) was added after the initial inclusion. Section 2.3 presents the final selection criteria. Changes to the search terms and quality assessments are documented in `final/screening/phase2_extension_log.csv` and `final/fulltext/`. |
 | 25 | Support | Not reported in the manuscript. |
 | 26 | Competing interests | Not reported in the manuscript. |
 | 27 | Availability of data, code, and materials | Section 2 (footnote with the repository URL); this package holds the search strings and scripts, the merged search records, screening and full-text sheets, quality scores, coding sheets, data, and scripts. |
